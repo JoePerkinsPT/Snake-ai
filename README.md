@@ -140,11 +140,29 @@ snake-ai-dqn/
 ├── README.md            # This file
 ├── LICENSE              # MIT License
 │
+├── results/             # Experimental results and visualizations
+│   ├── comparison_all_experiments.png
+│   ├── training_curves.png
+│   ├── learning_progression.png
+│   ├── wider_network_training.png
+│   └── baseline_training.png
+│
 └── model/               # Saved model files (created during training)
     └── model.pth
 ```
 
 ## 📊 Experimental Results
+
+### Visualizations
+
+![Comparison of All Experiments](results/comparison_all_experiments.png)
+*Figure 1: Performance comparison across all experimental configurations*
+
+![Training Curves](results/training_curves.png)
+*Figure 2: Learning progression over 500 training episodes*
+
+![Learning Progression](results/learning_progression.png)
+*Figure 3: Detailed learning progression by experiment*
 
 ### Neural Network Architecture Experiments
 
@@ -153,11 +171,17 @@ snake-ai-dqn/
 - Maximum Score: 69
 - Learning: Stable convergence
 
+![Baseline Training](results/baseline_training.png)
+*Baseline training curve for reference*
+
 **Wider Network (11 → 512 → 3)**
 - Average Score: 36.07 ± 12.70 ⭐ **Best Performance**
 - Maximum Score: 83
 - Improvement: +12.6% over baseline
 - Learning: Fastest convergence, most stable
+
+![Wider Network Training](results/wider_network_training.png)
+*Training curve showing superior performance of wider network*
 
 **Deeper Networks**
 - 3-layer (11 → 256 → 256 → 256 → 3): Failed (0.10 avg)

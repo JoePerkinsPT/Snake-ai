@@ -55,6 +55,7 @@ submission.zip
 *.zip
 *.pdf
 *.png
+!results/*.png
 *.jpg
 *.jpeg
 *.gif
