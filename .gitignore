@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# PyTorch
+*.pth
+*.pt
+model/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+experiments/
+experiment_tools/
+submission/
+submission.zip
+*.zip
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.csv
+*.json
+*.txt
+!requirements.txt
+!README.md
+!LICENSE
+!arial.ttf
+
+# Reports and assignments
+Final Report
+assignment
+GRADE_ASSESSMENT.md
+SUBMISSION_CHECKLIST.md
+
+# Keep arial.ttf but ignore other fonts
+*.ttf
+!arial.ttf
+
